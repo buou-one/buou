@@ -1,0 +1,23 @@
+name: 问题反馈（Bug）
+description: 使用 Buou 时遇到报错、卡顿或功能异常
+labels: ["bug"]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: 遇到了什么问题
+      description: 用大白话描述现象，可附截图（请遮挡个人密钥或隐私信息）。
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: 怎么触发的
+      placeholder: |
+        1. 打开 ...
+        2. 点击 ...
+  - type: input
+    id: version
+    attributes:
+      label: 系统与 Buou 版本
+      placeholder: 例如 macOS 15 / v2.0.0
