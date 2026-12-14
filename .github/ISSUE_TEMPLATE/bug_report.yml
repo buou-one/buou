@@ -1,23 +1,27 @@
-name: 问题反馈（Bug）
-description: 使用 Buou 时遇到报错、卡顿或功能异常
+name: Bug Report
+description: Report a crash, error, or unexpected behavior in Buou
 labels: ["bug"]
 body:
+  - type: markdown
+    attributes:
+      value: "Please describe the issue below. You may write in English, 中文, 日本語, 한국어, Русский, or Français."
   - type: textarea
     id: what
     attributes:
-      label: 遇到了什么问题
-      description: 用大白话描述现象，可附截图（请遮挡个人密钥或隐私信息）。
+      label: What happened?
+      description: Describe the issue clearly. Screenshots are welcome (please redact any API keys or private data).
     validations:
       required: true
   - type: textarea
     id: steps
     attributes:
-      label: 怎么触发的
+      label: Steps to reproduce
       placeholder: |
-        1. 打开 ...
-        2. 点击 ...
+        1. Open ...
+        2. Click ...
+        3. Observe ...
   - type: input
     id: version
     attributes:
-      label: 系统与 Buou 版本
-      placeholder: 例如 macOS 15 / v2.0.0
+      label: OS & Buou version
+      placeholder: e.g. macOS 15 / v2.0.0

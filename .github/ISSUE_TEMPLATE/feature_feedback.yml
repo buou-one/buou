@@ -1,11 +1,14 @@
-name: 功能建议与体验反馈
-description: 希望新增的能力或更好用的改进想法
+name: Feature Request / Feedback
+description: Suggest a new capability or UX improvement
 labels: ["feedback"]
 body:
+  - type: markdown
+    attributes:
+      value: "Share your idea below. You may write in English, 中文, 日本語, 한국어, Русский, or Français."
   - type: textarea
     id: idea
     attributes:
-      label: 想要什么效果
-      description: 讲讲你的使用场景和期待的体验。
+      label: What would you like to see?
+      description: Describe the use case and expected experience.
     validations:
       required: true

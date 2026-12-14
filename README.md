@@ -1,10 +1,12 @@
 # Buou
 
-官方网站：[https://buou.one](https://buou.one)
+**English** | [简体中文](README.zh-CN.md) | [日本語](README.ja.md) | [한국어](README.ko.md) | [Русский](README.ru.md) | [Français](README.fr.md)
 
-本仓库为 **Buou** 官方版本发布与用户反馈中心，用于：
+Official website: [https://buou.one](https://buou.one)
 
-- **下载官方安装包**：查看 [Releases](https://github.com/buou-dev/buou/releases) 获取最新版本安装包与 `SHA256SUMS.txt` 校验文件。
-- **提交问题与建议**：在 [Issues](https://github.com/buou-dev/buou/issues/new/choose) 报告使用故障或提出体验建议。
+This repository is the official **Buou** release and user feedback hub:
 
-> 注：软件内自动更新仅从本仓库正式发布的 Releases 拉取安装包，并强制校验版本防降级与 SHA-256 摘要。
+- **Download official installers**: Visit [Releases](https://github.com/buou-dev/buou/releases) for the latest builds and `SHA256SUMS.txt` verification checksums.
+- **Report issues & share ideas**: Open an issue in [Issues](https://github.com/buou-dev/buou/issues/new/choose) (English, 中文, 日本語, 한국어, Русский, and Français are all welcome).
+
+> Note: In-app auto-updates only fetch signed official releases from this repository and strictly verify semantic versions (anti-downgrade) and SHA-256 digests.
