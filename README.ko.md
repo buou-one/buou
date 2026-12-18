@@ -10,3 +10,13 @@
 - **버그 제보 및 기능 제안**: [Issues](https://github.com/buou-dev/buou/issues/new/choose)에 자유롭게 남겨주세요 (영어, 중국어, 일본어, 한국어, 러시아어, 프랑스어 모두 환영합니다).
 
 > 참고: 앱 내 자동 업데이트는 이 저장소의 공식 릴리스만 가져오며, 버전 다운그레이드 방지 및 SHA-256 해시를 엄격하게 검증합니다.
+
+## Star History
+
+<a href="https://www.star-history.com/#buou-one/buou&Date">
+ <picture>
+   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=buou-one/buou&type=Date&theme=dark" />
+   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/svg?repos=buou-one/buou&type=Date" />
+   <img alt="Star History Chart" src="https://api.star-history.com/svg?repos=buou-one/buou&type=Date" />
+ </picture>
+</a>

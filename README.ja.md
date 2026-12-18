@@ -10,3 +10,13 @@
 - **不具合報告・ご要望**：[Issues](https://github.com/buou-dev/buou/issues/new/choose) よりご投稿ください（英語・中国語・日本語・韓国語・ロシア語・フランス語に対応しています）。
 
 > 注意：アプリ内の自動アップデートは、このリポジトリの公式リリースのみを取得し、バージョンのダウングレード防止と SHA-256 ダイジェストを厳格に検証します。
+
+## Star History
+
+<a href="https://www.star-history.com/#buou-one/buou&Date">
+ <picture>
+   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=buou-one/buou&type=Date&theme=dark" />
+   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/svg?repos=buou-one/buou&type=Date" />
+   <img alt="Star History Chart" src="https://api.star-history.com/svg?repos=buou-one/buou&type=Date" />
+ </picture>
+</a>
